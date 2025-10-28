@@ -1,0 +1,59 @@
+digraph "System Architecture" {
+	nodesep=0.8 rankdir=TB
+	subgraph cluster_frontend {
+		color=lightblue label="Frontend Layer" style=filled
+		vue [label="Vue Framework"]
+		components [label=Components]
+		views [label=Views]
+		router [label=Router]
+		api [label="API Module"]
+		utils [label=Utils]
+		assets [label=Assets]
+		vue -> components
+		vue -> views
+		vue -> router
+		views -> components
+		views -> api
+		api -> utils
+		views -> assets
+	}
+	subgraph cluster_api {
+		color=lightgreen label="API Layer" style=filled
+		user_api [label="User APIs"]
+		admin_api [label="Admin APIs"]
+		message_api [label="Message APIs"]
+		user_api -> admin_api [style=dashed]
+		user_api -> message_api [style=dashed]
+	}
+	subgraph cluster_service {
+		color=lightyellow label="Backend Service Layer" style=filled
+		user_service [label="User Service"]
+		admin_service [label="Admin Service"]
+		bike_service [label="Bike Service"]
+		order_service [label="Order Service"]
+		message_service [label="Message Service"]
+		user_service -> order_service
+		admin_service -> user_service [style=dashed]
+		admin_service -> bike_service [style=dashed]
+		bike_service -> order_service
+		user_service -> message_service
+	}
+	subgraph cluster_data {
+		color=lightsalmon label="Data Storage Layer" style=filled
+		user_db [label="User Database"]
+		bike_db [label="Bike Database"]
+		order_db [label="Order Database"]
+		message_db [label="Message Database"]
+	}
+	api -> user_api
+	api -> admin_api
+	api -> message_api
+	user_api -> user_service
+	admin_api -> admin_service
+	message_api -> message_service
+	user_service -> user_db
+	admin_service -> user_db [style=dashed]
+	bike_service -> bike_db
+	order_service -> order_db
+	message_service -> message_db
+}

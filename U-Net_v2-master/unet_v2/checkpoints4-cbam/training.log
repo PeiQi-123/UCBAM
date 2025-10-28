@@ -1,0 +1,76 @@
+2025-10-25 00:32:35,695 - INFO - === 训练开始 ===
+2025-10-25 00:32:35,695 - INFO - 设备: cuda
+2025-10-25 00:32:35,695 - INFO - 数据根目录: C:\Users\lying\Desktop\隧道\归档
+2025-10-25 00:32:35,696 - INFO - 日志文件: ./checkpoints4-cbam/training.log
+2025-10-25 00:32:35,696 - INFO - 将从检查点继续训练: /root/UCBAM/U-Net_v2-master/checkpoints3-cbam/best_model.pth
+2025-10-25 00:32:35,696 - INFO - 检查数据集结构:
+2025-10-25 00:32:35,696 - INFO -   C:\Users\lying\Desktop\隧道\归档 - 未知 - 存在: False
+2025-10-25 00:32:35,696 - INFO -   C:\Users\lying\Desktop\隧道\归档/JPEGImages - 未知 - 存在: False
+2025-10-25 00:32:35,696 - INFO -   C:\Users\lying\Desktop\隧道\归档/SegmentationClass - 未知 - 存在: False
+2025-10-25 00:32:35,696 - INFO -   C:\Users\lying\Desktop\隧道\归档/ImageSets/Main - 未知 - 存在: False
+2025-10-25 00:32:35,696 - INFO -   C:\Users\lying\Desktop\隧道\归档/ImageSets/Main/train.txt - 未知 - 存在: False
+2025-10-25 00:32:35,696 - INFO -   C:\Users\lying\Desktop\隧道\归档/ImageSets/Main/val.txt - 未知 - 存在: False
+2025-10-25 00:32:35,696 - ERROR - ❌ 数据集结构不完整！
+2025-10-25 00:34:01,160 - INFO - === 训练开始 ===
+2025-10-25 00:34:01,161 - INFO - 设备: cuda
+2025-10-25 00:34:01,161 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-25 00:34:01,161 - INFO - 日志文件: ./checkpoints4-cbam/training.log
+2025-10-25 00:34:01,161 - INFO - 将从检查点继续训练: /root/UCBAM/U-Net_v2-master/checkpoints3-cbam/best_model.pth
+2025-10-25 00:34:01,161 - INFO - 检查数据集结构:
+2025-10-25 00:34:01,161 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-25 00:34:01,161 - INFO -     包含 3 个文件/文件夹
+2025-10-25 00:34:01,161 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-25 00:34:01,162 - INFO -     包含 574 个文件/文件夹
+2025-10-25 00:34:01,162 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-25 00:34:01,163 - INFO -     包含 574 个文件/文件夹
+2025-10-25 00:34:01,163 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-25 00:34:01,163 - INFO -     包含 4 个文件/文件夹
+2025-10-25 00:34:01,164 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-25 00:34:01,164 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-25 00:34:01,164 - INFO - 准备数据加载器...
+2025-10-25 00:34:01,166 - INFO - 训练集样本数: 429
+2025-10-25 00:34:01,166 - INFO - 验证集样本数: 145
+2025-10-25 00:34:01,434 - INFO - 初始化模型...
+2025-10-25 00:34:02,468 - INFO - 模型参数量: 总参数 25,080,420, 可训练参数 25,080,420
+2025-10-25 00:34:02,469 - INFO - 使用官方结构损失函数 (Structure Loss)
+2025-10-25 00:34:03,273 - INFO - 加载检查点: /root/UCBAM/U-Net_v2-master/checkpoints3-cbam/best_model.pth
+2025-10-25 00:34:03,697 - INFO - 成功加载 424 个参数
+2025-10-25 00:34:03,697 - INFO - 使用预训练权重，但从头开始训练 (epoch 0)，之前最佳 IoU: 0.2486
+2025-10-25 00:34:03,697 - INFO - 由于模型结构变化，优化器状态已重置
+2025-10-25 00:34:03,703 - INFO - 已恢复优化器超参数
+2025-10-25 00:34:03,703 - INFO - 开始训练...
+2025-10-25 00:34:23,954 - INFO - Epoch 1/300: Train Loss: 1.2483, Val Loss: 1.2359, IoU: 0.0023, Dice: 0.0046, Precision: 0.0116, Recall: 0.0029, F1: 0.0046, LR: 5.00e-04
+2025-10-25 00:34:42,884 - INFO - Epoch 2/300: Train Loss: 0.9556, Val Loss: 1.0879, IoU: 0.0059, Dice: 0.0118, Precision: 0.0506, Recall: 0.0067, F1: 0.0118, LR: 4.88e-04
+2025-10-25 00:35:01,995 - INFO - Epoch 3/300: Train Loss: 0.8578, Val Loss: 1.0344, IoU: 0.0058, Dice: 0.0115, Precision: 0.0453, Recall: 0.0066, F1: 0.0115, LR: 4.52e-04
+2025-10-25 00:35:22,215 - INFO - Epoch 4/300: Train Loss: 0.8254, Val Loss: 0.9966, IoU: 0.0065, Dice: 0.0130, Precision: 0.0699, Recall: 0.0071, F1: 0.0130, LR: 3.97e-04
+2025-10-25 00:35:41,036 - INFO - Epoch 5/300: Train Loss: 0.7948, Val Loss: 0.9703, IoU: 0.0043, Dice: 0.0086, Precision: 0.0767, Recall: 0.0045, F1: 0.0086, LR: 3.28e-04
+2025-10-25 00:35:59,769 - INFO - Epoch 6/300: Train Loss: 0.7795, Val Loss: 0.9525, IoU: 0.0033, Dice: 0.0065, Precision: 0.1399, Recall: 0.0033, F1: 0.0065, LR: 2.51e-04
+2025-10-25 00:36:18,754 - INFO - Epoch 7/300: Train Loss: 0.7652, Val Loss: 0.9453, IoU: 0.0059, Dice: 0.0117, Precision: 0.1256, Recall: 0.0061, F1: 0.0117, LR: 1.73e-04
+2025-10-25 00:36:37,575 - INFO - Epoch 8/300: Train Loss: 0.7562, Val Loss: 0.9444, IoU: 0.0079, Dice: 0.0158, Precision: 0.1762, Recall: 0.0083, F1: 0.0158, LR: 1.04e-04
+2025-10-25 00:36:56,480 - INFO - Epoch 9/300: Train Loss: 0.7487, Val Loss: 0.9396, IoU: 0.0085, Dice: 0.0168, Precision: 0.1825, Recall: 0.0088, F1: 0.0168, LR: 4.87e-05
+2025-10-25 00:37:15,554 - INFO - Epoch 10/300: Train Loss: 0.7468, Val Loss: 0.9386, IoU: 0.0070, Dice: 0.0138, Precision: 0.1619, Recall: 0.0072, F1: 0.0138, LR: 1.32e-05
+2025-10-25 00:37:34,877 - INFO - Epoch 11/300: Train Loss: 0.7535, Val Loss: 0.9389, IoU: 0.0088, Dice: 0.0175, Precision: 0.1755, Recall: 0.0092, F1: 0.0175, LR: 5.00e-04
+2025-10-25 00:37:53,434 - INFO - Epoch 12/300: Train Loss: 0.7608, Val Loss: 0.9293, IoU: 0.0153, Dice: 0.0301, Precision: 0.1756, Recall: 0.0165, F1: 0.0301, LR: 4.97e-04
+2025-10-25 00:38:11,975 - INFO - Epoch 13/300: Train Loss: 0.7502, Val Loss: 0.9227, IoU: 0.0501, Dice: 0.0955, Precision: 0.1589, Recall: 0.0682, F1: 0.0955, LR: 4.88e-04
+2025-10-25 00:38:30,646 - INFO - Epoch 14/300: Train Loss: 0.7474, Val Loss: 0.9264, IoU: 0.0464, Dice: 0.0887, Precision: 0.1511, Recall: 0.0628, F1: 0.0887, LR: 4.73e-04
+2025-10-25 00:38:49,779 - INFO - Epoch 15/300: Train Loss: 0.7458, Val Loss: 0.9107, IoU: 0.0613, Dice: 0.1155, Precision: 0.1333, Recall: 0.1020, F1: 0.1155, LR: 4.52e-04
+2025-10-25 00:39:08,552 - INFO - Epoch 16/300: Train Loss: 0.7431, Val Loss: 0.8960, IoU: 0.0653, Dice: 0.1227, Precision: 0.1351, Recall: 0.1123, F1: 0.1227, LR: 4.27e-04
+2025-10-25 00:39:28,281 - INFO - Epoch 17/300: Train Loss: 0.7333, Val Loss: 0.8919, IoU: 0.0659, Dice: 0.1237, Precision: 0.1486, Recall: 0.1060, F1: 0.1237, LR: 3.97e-04
+2025-10-25 00:39:47,126 - INFO - Epoch 18/300: Train Loss: 0.7326, Val Loss: 0.9022, IoU: 0.0602, Dice: 0.1136, Precision: 0.1432, Recall: 0.0942, F1: 0.1136, LR: 3.64e-04
+2025-10-25 00:40:05,925 - INFO - Epoch 19/300: Train Loss: 0.7259, Val Loss: 0.8921, IoU: 0.0743, Dice: 0.1384, Precision: 0.1424, Recall: 0.1346, F1: 0.1384, LR: 3.28e-04
+2025-10-25 00:40:24,609 - INFO - Epoch 20/300: Train Loss: 0.7237, Val Loss: 0.8770, IoU: 0.0789, Dice: 0.1462, Precision: 0.1429, Recall: 0.1496, F1: 0.1462, LR: 2.90e-04
+2025-10-25 00:40:43,072 - INFO - Epoch 21/300: Train Loss: 0.7145, Val Loss: 0.8795, IoU: 0.0863, Dice: 0.1589, Precision: 0.1460, Recall: 0.1744, F1: 0.1589, LR: 2.51e-04
+2025-10-25 00:41:01,820 - INFO - Epoch 22/300: Train Loss: 0.7136, Val Loss: 0.8786, IoU: 0.0822, Dice: 0.1519, Precision: 0.1445, Recall: 0.1603, F1: 0.1519, LR: 2.11e-04
+2025-10-25 00:41:20,527 - INFO - Epoch 23/300: Train Loss: 0.7030, Val Loss: 0.8956, IoU: 0.0854, Dice: 0.1573, Precision: 0.1561, Recall: 0.1586, F1: 0.1573, LR: 1.73e-04
+2025-10-25 00:41:40,567 - INFO - Epoch 24/300: Train Loss: 0.7052, Val Loss: 0.8747, IoU: 0.0932, Dice: 0.1705, Precision: 0.1500, Recall: 0.1975, F1: 0.1705, LR: 1.37e-04
+2025-10-25 00:41:59,290 - INFO - Epoch 25/300: Train Loss: 0.7043, Val Loss: 0.8819, IoU: 0.0908, Dice: 0.1664, Precision: 0.1497, Recall: 0.1873, F1: 0.1664, LR: 1.04e-04
+2025-10-25 00:42:18,419 - INFO - Epoch 26/300: Train Loss: 0.7039, Val Loss: 0.8869, IoU: 0.0934, Dice: 0.1709, Precision: 0.1489, Recall: 0.2005, F1: 0.1709, LR: 7.41e-05
+2025-10-25 00:42:37,232 - INFO - Epoch 27/300: Train Loss: 0.6994, Val Loss: 0.8755, IoU: 0.0945, Dice: 0.1727, Precision: 0.1525, Recall: 0.1990, F1: 0.1727, LR: 4.87e-05
+2025-10-25 00:42:56,224 - INFO - Epoch 28/300: Train Loss: 0.7006, Val Loss: 0.8722, IoU: 0.0941, Dice: 0.1721, Precision: 0.1543, Recall: 0.1946, F1: 0.1721, LR: 2.82e-05
+2025-10-25 00:43:15,028 - INFO - Epoch 29/300: Train Loss: 0.6955, Val Loss: 0.8732, IoU: 0.0943, Dice: 0.1724, Precision: 0.1534, Recall: 0.1968, F1: 0.1724, LR: 1.32e-05
+2025-10-25 00:43:33,513 - INFO - Epoch 30/300: Train Loss: 0.7002, Val Loss: 0.8718, IoU: 0.0947, Dice: 0.1730, Precision: 0.1528, Recall: 0.1994, F1: 0.1730, LR: 4.07e-06
+2025-10-25 00:43:33,513 - INFO - 早停机制触发: 30个epoch未改善
+2025-10-25 00:43:33,513 - INFO - 训练总时间: 0h 9m 29s
+2025-10-25 00:43:33,519 - INFO - 训练指标已保存到: ./checkpoints4-cbam/training_metrics.csv
+2025-10-25 00:43:35,699 - INFO - 训练图表已更新: ./checkpoints4-cbam/training_metrics.png
+2025-10-25 00:43:35,699 - INFO - 训练完成! 最佳验证IoU: 0.2486

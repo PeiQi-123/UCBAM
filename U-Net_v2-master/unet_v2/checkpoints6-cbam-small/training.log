@@ -1,0 +1,667 @@
+2025-10-28 09:34:43,676 - INFO - === 开始训练 ===
+2025-10-28 09:34:43,676 - INFO - 设备: cuda
+2025-10-28 09:34:43,676 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 09:34:43,676 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 09:34:43,676 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 09:34:43,676 - INFO - 使用后处理: True
+2025-10-28 09:34:43,677 - INFO - 检查数据集结构:
+2025-10-28 09:34:43,677 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 09:34:43,677 - INFO -     包含 3 个文件/文件夹
+2025-10-28 09:34:43,677 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 09:34:43,677 - INFO -     包含 574 个文件/文件夹
+2025-10-28 09:34:43,677 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 09:34:43,677 - INFO -     包含 574 个文件/文件夹
+2025-10-28 09:34:43,677 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 09:34:43,677 - INFO -     包含 4 个文件/文件夹
+2025-10-28 09:34:43,678 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 09:34:43,678 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 09:34:43,678 - INFO - 准备数据加载器...
+2025-10-28 09:34:43,678 - INFO - 训练集样本数: 429
+2025-10-28 09:34:43,678 - INFO - 验证集样本数: 145
+2025-10-28 09:34:43,896 - INFO - 初始化轻量级模型...
+2025-10-28 09:34:44,160 - INFO - ✅ 成功加载检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints5-cbam-small/best_model.pth
+2025-10-28 09:34:44,160 - INFO - 从 epoch 0 继续训练
+2025-10-28 09:34:44,160 - INFO - 之前最佳 IoU: 0.2901
+2025-10-28 09:34:44,161 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 09:34:44,161 - INFO - 后处理器已初始化
+2025-10-28 09:34:44,161 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 09:34:44,161 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 09:34:44,163 - INFO - ✅ 优化器状态已恢复
+2025-10-28 09:34:44,163 - INFO - 开始训练...
+2025-10-28 09:35:31,977 - INFO - Epoch 1/200: Train Loss: 0.5296, Val Loss: 0.6027, Raw IoU: 0.2792, Raw Dice: 0.4365, LR: 2.50e-05, Best IoU: 0.0000, Post IoU: 0.2791, Post Dice: 0.4364, Best Post IoU: 0.0000
+2025-10-28 09:35:32,057 - INFO - 🚀 保存最佳模型，后处理验证IoU: 0.2791
+2025-10-28 09:36:19,214 - INFO - Epoch 2/200: Train Loss: 0.5348, Val Loss: 0.5954, Raw IoU: 0.2847, Raw Dice: 0.4432, LR: 2.50e-05, Best IoU: 0.2792, Post IoU: 0.2846, Post Dice: 0.4431, Best Post IoU: 0.2791
+2025-10-28 09:36:19,216 - INFO - 删除之前的最佳模型
+2025-10-28 09:36:19,290 - INFO - 🚀 保存最佳模型，后处理验证IoU: 0.2846
+2025-10-28 09:37:06,177 - INFO - Epoch 3/200: Train Loss: 0.5487, Val Loss: 0.6054, Raw IoU: 0.2841, Raw Dice: 0.4425, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2841, Post Dice: 0.4425, Best Post IoU: 0.2846
+2025-10-28 09:37:53,434 - INFO - Epoch 4/200: Train Loss: 0.5371, Val Loss: 0.6068, Raw IoU: 0.2780, Raw Dice: 0.4350, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2780, Post Dice: 0.4350, Best Post IoU: 0.2846
+2025-10-28 09:38:40,387 - INFO - Epoch 5/200: Train Loss: 0.5385, Val Loss: 0.6029, Raw IoU: 0.2831, Raw Dice: 0.4413, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2830, Post Dice: 0.4411, Best Post IoU: 0.2846
+2025-10-28 09:39:27,297 - INFO - Epoch 6/200: Train Loss: 0.5417, Val Loss: 0.6034, Raw IoU: 0.2841, Raw Dice: 0.4425, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2841, Post Dice: 0.4425, Best Post IoU: 0.2846
+2025-10-28 09:40:13,780 - INFO - Epoch 7/200: Train Loss: 0.5430, Val Loss: 0.6067, Raw IoU: 0.2813, Raw Dice: 0.4390, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2811, Post Dice: 0.4389, Best Post IoU: 0.2846
+2025-10-28 09:41:00,563 - INFO - Epoch 8/200: Train Loss: 0.5441, Val Loss: 0.6040, Raw IoU: 0.2800, Raw Dice: 0.4375, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2799, Post Dice: 0.4374, Best Post IoU: 0.2846
+2025-10-28 09:41:46,647 - INFO - Epoch 9/200: Train Loss: 0.5378, Val Loss: 0.6050, Raw IoU: 0.2783, Raw Dice: 0.4355, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2783, Post Dice: 0.4354, Best Post IoU: 0.2846
+2025-10-28 09:42:33,016 - INFO - Epoch 10/200: Train Loss: 0.5394, Val Loss: 0.6021, Raw IoU: 0.2801, Raw Dice: 0.4376, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2800, Post Dice: 0.4375, Best Post IoU: 0.2846
+2025-10-28 09:43:19,308 - INFO - Epoch 11/200: Train Loss: 0.5330, Val Loss: 0.6058, Raw IoU: 0.2755, Raw Dice: 0.4320, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2755, Post Dice: 0.4320, Best Post IoU: 0.2846
+2025-10-28 09:44:05,728 - INFO - Epoch 12/200: Train Loss: 0.5325, Val Loss: 0.6061, Raw IoU: 0.2761, Raw Dice: 0.4327, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2761, Post Dice: 0.4328, Best Post IoU: 0.2846
+2025-10-28 09:44:52,501 - INFO - Epoch 13/200: Train Loss: 0.5327, Val Loss: 0.5999, Raw IoU: 0.2803, Raw Dice: 0.4378, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2801, Post Dice: 0.4376, Best Post IoU: 0.2846
+2025-10-28 09:45:39,274 - INFO - Epoch 14/200: Train Loss: 0.5303, Val Loss: 0.6013, Raw IoU: 0.2802, Raw Dice: 0.4378, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2802, Post Dice: 0.4378, Best Post IoU: 0.2846
+2025-10-28 09:46:25,891 - INFO - Epoch 15/200: Train Loss: 0.5320, Val Loss: 0.6024, Raw IoU: 0.2777, Raw Dice: 0.4347, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2778, Post Dice: 0.4348, Best Post IoU: 0.2846
+2025-10-28 09:47:12,490 - INFO - Epoch 16/200: Train Loss: 0.5354, Val Loss: 0.5999, Raw IoU: 0.2827, Raw Dice: 0.4408, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2826, Post Dice: 0.4407, Best Post IoU: 0.2846
+2025-10-28 09:47:58,865 - INFO - Epoch 17/200: Train Loss: 0.5342, Val Loss: 0.6007, Raw IoU: 0.2795, Raw Dice: 0.4368, LR: 2.50e-05, Best IoU: 0.2847, Post IoU: 0.2793, Post Dice: 0.4366, Best Post IoU: 0.2846
+2025-10-28 09:48:45,420 - INFO - Epoch 18/200: Train Loss: 0.5301, Val Loss: 0.6035, Raw IoU: 0.2757, Raw Dice: 0.4322, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2756, Post Dice: 0.4322, Best Post IoU: 0.2846
+2025-10-28 09:49:31,866 - INFO - Epoch 19/200: Train Loss: 0.5332, Val Loss: 0.5987, Raw IoU: 0.2805, Raw Dice: 0.4381, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2804, Post Dice: 0.4379, Best Post IoU: 0.2846
+2025-10-28 09:50:18,454 - INFO - Epoch 20/200: Train Loss: 0.5310, Val Loss: 0.6016, Raw IoU: 0.2787, Raw Dice: 0.4359, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2786, Post Dice: 0.4358, Best Post IoU: 0.2846
+2025-10-28 09:50:18,459 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 09:50:20,792 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 09:50:26,958 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_20.png
+2025-10-28 09:51:13,016 - INFO - Epoch 21/200: Train Loss: 0.5252, Val Loss: 0.5990, Raw IoU: 0.2804, Raw Dice: 0.4380, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2803, Post Dice: 0.4379, Best Post IoU: 0.2846
+2025-10-28 09:51:58,707 - INFO - Epoch 22/200: Train Loss: 0.5332, Val Loss: 0.5993, Raw IoU: 0.2793, Raw Dice: 0.4366, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2792, Post Dice: 0.4365, Best Post IoU: 0.2846
+2025-10-28 09:52:44,689 - INFO - Epoch 23/200: Train Loss: 0.5283, Val Loss: 0.5990, Raw IoU: 0.2807, Raw Dice: 0.4383, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2808, Post Dice: 0.4384, Best Post IoU: 0.2846
+2025-10-28 09:53:30,736 - INFO - Epoch 24/200: Train Loss: 0.5293, Val Loss: 0.6014, Raw IoU: 0.2778, Raw Dice: 0.4348, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2778, Post Dice: 0.4348, Best Post IoU: 0.2846
+2025-10-28 09:54:16,647 - INFO - Epoch 25/200: Train Loss: 0.5253, Val Loss: 0.6014, Raw IoU: 0.2774, Raw Dice: 0.4344, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2774, Post Dice: 0.4343, Best Post IoU: 0.2846
+2025-10-28 09:55:02,557 - INFO - Epoch 26/200: Train Loss: 0.5275, Val Loss: 0.6006, Raw IoU: 0.2762, Raw Dice: 0.4328, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2762, Post Dice: 0.4329, Best Post IoU: 0.2846
+2025-10-28 09:55:48,603 - INFO - Epoch 27/200: Train Loss: 0.5276, Val Loss: 0.5997, Raw IoU: 0.2787, Raw Dice: 0.4359, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2786, Post Dice: 0.4358, Best Post IoU: 0.2846
+2025-10-28 09:56:34,755 - INFO - Epoch 28/200: Train Loss: 0.5271, Val Loss: 0.6003, Raw IoU: 0.2763, Raw Dice: 0.4330, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2762, Post Dice: 0.4329, Best Post IoU: 0.2846
+2025-10-28 09:57:20,775 - INFO - Epoch 29/200: Train Loss: 0.5249, Val Loss: 0.6000, Raw IoU: 0.2767, Raw Dice: 0.4334, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2766, Post Dice: 0.4333, Best Post IoU: 0.2846
+2025-10-28 09:58:06,867 - INFO - Epoch 30/200: Train Loss: 0.5199, Val Loss: 0.6008, Raw IoU: 0.2761, Raw Dice: 0.4327, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2760, Post Dice: 0.4326, Best Post IoU: 0.2846
+2025-10-28 09:58:53,097 - INFO - Epoch 31/200: Train Loss: 0.5213, Val Loss: 0.6012, Raw IoU: 0.2739, Raw Dice: 0.4301, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2740, Post Dice: 0.4302, Best Post IoU: 0.2846
+2025-10-28 09:59:39,083 - INFO - Epoch 32/200: Train Loss: 0.5280, Val Loss: 0.6013, Raw IoU: 0.2780, Raw Dice: 0.4350, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2781, Post Dice: 0.4351, Best Post IoU: 0.2846
+2025-10-28 10:00:25,022 - INFO - Epoch 33/200: Train Loss: 0.5250, Val Loss: 0.6031, Raw IoU: 0.2755, Raw Dice: 0.4319, LR: 1.25e-05, Best IoU: 0.2847, Post IoU: 0.2755, Post Dice: 0.4320, Best Post IoU: 0.2846
+2025-10-28 10:01:11,074 - INFO - Epoch 34/200: Train Loss: 0.5265, Val Loss: 0.5996, Raw IoU: 0.2760, Raw Dice: 0.4326, LR: 6.25e-06, Best IoU: 0.2847, Post IoU: 0.2761, Post Dice: 0.4327, Best Post IoU: 0.2846
+2025-10-28 10:01:57,154 - INFO - Epoch 35/200: Train Loss: 0.5249, Val Loss: 0.6015, Raw IoU: 0.2768, Raw Dice: 0.4335, LR: 6.25e-06, Best IoU: 0.2847, Post IoU: 0.2768, Post Dice: 0.4335, Best Post IoU: 0.2846
+2025-10-28 10:02:43,112 - INFO - Epoch 36/200: Train Loss: 0.5244, Val Loss: 0.6011, Raw IoU: 0.2758, Raw Dice: 0.4324, LR: 6.25e-06, Best IoU: 0.2847, Post IoU: 0.2759, Post Dice: 0.4324, Best Post IoU: 0.2846
+2025-10-28 10:28:25,476 - INFO - === 开始训练 ===
+2025-10-28 10:28:25,476 - INFO - 设备: cuda
+2025-10-28 10:28:25,476 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 10:28:25,476 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 10:28:25,476 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 10:28:25,476 - INFO - 使用后处理: True
+2025-10-28 10:28:25,713 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints6-cbam-small/best_model.pth
+2025-10-28 10:28:25,713 - INFO - 检查点中的epoch: 1
+2025-10-28 10:28:25,713 - INFO - 检查点中的最佳IoU: 0.2847
+2025-10-28 10:28:25,713 - INFO - 检查点中的最佳后处理IoU: 0.2846
+2025-10-28 10:28:25,713 - INFO - 检查数据集结构:
+2025-10-28 10:28:25,713 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 10:28:25,713 - INFO -     包含 3 个文件/文件夹
+2025-10-28 10:28:25,713 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 10:28:25,713 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:28:25,713 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 10:28:25,714 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:28:25,714 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 10:28:25,714 - INFO -     包含 4 个文件/文件夹
+2025-10-28 10:28:25,714 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 10:28:25,714 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 10:28:25,714 - INFO - 准备数据加载器...
+2025-10-28 10:28:25,715 - INFO - 训练集样本数: 429
+2025-10-28 10:28:25,715 - INFO - 验证集样本数: 145
+2025-10-28 10:28:25,936 - INFO - 初始化轻量级模型...
+2025-10-28 10:28:26,039 - INFO - ✅ 成功加载检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints6-cbam-small/best_model.pth
+2025-10-28 10:28:26,039 - INFO - 从 epoch 1 继续训练
+2025-10-28 10:28:26,039 - INFO - 之前最佳 IoU: 0.2847
+2025-10-28 10:28:26,040 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 10:28:26,040 - INFO - 后处理器已初始化
+2025-10-28 10:28:26,040 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 10:28:26,040 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 10:28:26,042 - INFO - ✅ 优化器状态已恢复
+2025-10-28 10:28:26,042 - INFO - 开始训练... 从epoch 0开始
+2025-10-28 10:46:36,218 - INFO - === 开始训练 ===
+2025-10-28 10:46:36,218 - INFO - 设备: cuda
+2025-10-28 10:46:36,218 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 10:46:36,218 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 10:46:36,218 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 10:46:36,218 - INFO - 使用后处理: False
+2025-10-28 10:46:36,475 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints5-cbam-small/best_model.pth
+2025-10-28 10:46:36,475 - INFO - 检查点中的epoch: 0
+2025-10-28 10:46:36,475 - INFO - 检查点中的最佳IoU: 0.2901
+2025-10-28 10:46:36,475 - INFO - 检查点中的最佳后处理IoU: 0.2895
+2025-10-28 10:46:36,475 - INFO - 检查数据集结构:
+2025-10-28 10:46:36,475 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 10:46:36,475 - INFO -     包含 3 个文件/文件夹
+2025-10-28 10:46:36,475 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 10:46:36,475 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:46:36,475 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 10:46:36,476 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:46:36,476 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 10:46:36,476 - INFO -     包含 4 个文件/文件夹
+2025-10-28 10:46:36,476 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 10:46:36,476 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 10:46:36,476 - INFO - 准备数据加载器...
+2025-10-28 10:46:36,477 - INFO - 训练集样本数: 429
+2025-10-28 10:46:36,477 - INFO - 验证集样本数: 145
+2025-10-28 10:46:36,707 - INFO - 初始化轻量级模型...
+2025-10-28 10:46:36,746 - INFO - ✅ 成功加载检查点，从 epoch 1 继续训练
+2025-10-28 10:46:36,746 - INFO - 之前最佳 IoU: 0.2901
+2025-10-28 10:46:36,746 - INFO - 之前最佳后处理 IoU: 0.2895
+2025-10-28 10:46:36,747 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 10:46:36,747 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 10:46:36,747 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 10:46:36,749 - INFO - ✅ 优化器状态已恢复
+2025-10-28 10:46:36,750 - INFO - 开始训练... 从epoch 1开始
+2025-10-28 10:49:31,989 - INFO - === 开始训练 ===
+2025-10-28 10:49:31,990 - INFO - 设备: cuda
+2025-10-28 10:49:31,990 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 10:49:31,990 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 10:49:31,990 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 10:49:31,990 - INFO - 使用后处理: False
+2025-10-28 10:49:32,225 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints5-cbam-small/best_model.pth
+2025-10-28 10:49:32,225 - INFO - 检查点中的epoch: 0
+2025-10-28 10:49:32,225 - INFO - 检查点中的最佳IoU: 0.2901
+2025-10-28 10:49:32,226 - INFO - 检查点中的最佳后处理IoU: 0.2895
+2025-10-28 10:49:32,226 - INFO - 检查数据集结构:
+2025-10-28 10:49:32,226 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 10:49:32,226 - INFO -     包含 3 个文件/文件夹
+2025-10-28 10:49:32,226 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 10:49:32,226 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:49:32,226 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 10:49:32,226 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:49:32,226 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 10:49:32,227 - INFO -     包含 4 个文件/文件夹
+2025-10-28 10:49:32,227 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 10:49:32,227 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 10:49:32,227 - INFO - 准备数据加载器...
+2025-10-28 10:49:32,228 - INFO - 训练集样本数: 429
+2025-10-28 10:49:32,228 - INFO - 验证集样本数: 145
+2025-10-28 10:49:32,447 - INFO - 初始化轻量级模型...
+2025-10-28 10:49:32,482 - INFO - ✅ 成功加载检查点，从 epoch 1 继续训练
+2025-10-28 10:49:32,483 - INFO - 之前最佳 IoU: 0.2901
+2025-10-28 10:49:32,483 - INFO - 之前最佳后处理 IoU: 0.2895
+2025-10-28 10:49:32,483 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 10:49:32,484 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 10:49:32,484 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 10:49:32,485 - INFO - ✅ 优化器状态已恢复
+2025-10-28 10:49:32,486 - INFO - 开始训练... 从epoch 1开始
+2025-10-28 10:49:51,735 - INFO - Epoch 2/200: Train Loss: 0.5296, Val Loss: 0.6026, Raw IoU: 0.2792, Raw Dice: 0.4365, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:50:09,831 - INFO - Epoch 3/200: Train Loss: 0.5348, Val Loss: 0.5954, Raw IoU: 0.2847, Raw Dice: 0.4433, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:50:28,168 - INFO - Epoch 4/200: Train Loss: 0.5487, Val Loss: 0.6053, Raw IoU: 0.2841, Raw Dice: 0.4425, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:50:46,041 - INFO - Epoch 5/200: Train Loss: 0.5371, Val Loss: 0.6069, Raw IoU: 0.2780, Raw Dice: 0.4351, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:51:04,050 - INFO - Epoch 6/200: Train Loss: 0.5384, Val Loss: 0.6030, Raw IoU: 0.2831, Raw Dice: 0.4413, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:51:22,217 - INFO - Epoch 7/200: Train Loss: 0.5417, Val Loss: 0.6034, Raw IoU: 0.2840, Raw Dice: 0.4423, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:51:40,057 - INFO - Epoch 8/200: Train Loss: 0.5429, Val Loss: 0.6068, Raw IoU: 0.2811, Raw Dice: 0.4388, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:51:58,797 - INFO - Epoch 9/200: Train Loss: 0.5441, Val Loss: 0.6040, Raw IoU: 0.2802, Raw Dice: 0.4377, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:52:17,177 - INFO - Epoch 10/200: Train Loss: 0.5377, Val Loss: 0.6048, Raw IoU: 0.2784, Raw Dice: 0.4355, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:52:35,394 - INFO - Epoch 11/200: Train Loss: 0.5395, Val Loss: 0.6021, Raw IoU: 0.2802, Raw Dice: 0.4378, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:52:53,527 - INFO - Epoch 12/200: Train Loss: 0.5329, Val Loss: 0.6055, Raw IoU: 0.2759, Raw Dice: 0.4324, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:53:11,531 - INFO - Epoch 13/200: Train Loss: 0.5325, Val Loss: 0.6060, Raw IoU: 0.2761, Raw Dice: 0.4328, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:53:40,908 - INFO - === 开始训练 ===
+2025-10-28 10:53:40,908 - INFO - 设备: cuda
+2025-10-28 10:53:40,908 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 10:53:40,909 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 10:53:40,909 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 10:53:40,909 - INFO - 使用后处理: False
+2025-10-28 10:53:41,138 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints5-cbam-small/best_model.pth
+2025-10-28 10:53:41,138 - INFO - 检查点中的epoch: 0
+2025-10-28 10:53:41,138 - INFO - 检查点中的最佳IoU: 0.2901
+2025-10-28 10:53:41,138 - INFO - 检查点中的最佳后处理IoU: 0.2895
+2025-10-28 10:53:41,138 - INFO - 检查数据集结构:
+2025-10-28 10:53:41,138 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 10:53:41,138 - INFO -     包含 3 个文件/文件夹
+2025-10-28 10:53:41,138 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 10:53:41,139 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:53:41,139 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 10:53:41,139 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:53:41,139 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 10:53:41,139 - INFO -     包含 4 个文件/文件夹
+2025-10-28 10:53:41,139 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 10:53:41,139 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 10:53:41,139 - INFO - 准备数据加载器...
+2025-10-28 10:53:41,140 - INFO - 训练集样本数: 429
+2025-10-28 10:53:41,140 - INFO - 验证集样本数: 145
+2025-10-28 10:53:41,354 - INFO - 初始化轻量级模型...
+2025-10-28 10:53:41,389 - INFO - ✅ 成功加载检查点，从 epoch 1 继续训练
+2025-10-28 10:53:41,389 - INFO - 之前最佳 IoU: 0.2901
+2025-10-28 10:53:41,389 - INFO - 之前最佳后处理 IoU: 0.2895
+2025-10-28 10:53:41,390 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 10:53:41,390 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 10:53:41,390 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 10:53:41,392 - INFO - ✅ 优化器状态已恢复
+2025-10-28 10:53:41,392 - INFO - 开始训练... 从epoch 1开始
+2025-10-28 10:54:44,498 - INFO - === 开始训练 ===
+2025-10-28 10:54:44,498 - INFO - 设备: cuda
+2025-10-28 10:54:44,498 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 10:54:44,498 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 10:54:44,498 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 10:54:44,498 - INFO - 使用后处理: False
+2025-10-28 10:54:44,731 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints5-cbam-small/best_model.pth
+2025-10-28 10:54:44,731 - INFO - 检查点中的epoch: 0
+2025-10-28 10:54:44,731 - INFO - 检查点中的最佳IoU: 0.2901
+2025-10-28 10:54:44,731 - INFO - 检查点中的最佳后处理IoU: 0.2895
+2025-10-28 10:54:44,731 - INFO - 检查数据集结构:
+2025-10-28 10:54:44,732 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 10:54:44,732 - INFO -     包含 3 个文件/文件夹
+2025-10-28 10:54:44,732 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 10:54:44,732 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:54:44,732 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 10:54:44,732 - INFO -     包含 574 个文件/文件夹
+2025-10-28 10:54:44,732 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 10:54:44,732 - INFO -     包含 4 个文件/文件夹
+2025-10-28 10:54:44,732 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 10:54:44,733 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 10:54:44,733 - INFO - 准备数据加载器...
+2025-10-28 10:54:44,733 - INFO - 训练集样本数: 429
+2025-10-28 10:54:44,733 - INFO - 验证集样本数: 145
+2025-10-28 10:54:44,946 - INFO - 初始化轻量级模型...
+2025-10-28 10:54:44,981 - INFO - ✅ 成功加载检查点，从 epoch 1 继续训练
+2025-10-28 10:54:44,981 - INFO - 之前最佳 IoU: 0.2901
+2025-10-28 10:54:44,981 - INFO - 之前最佳后处理 IoU: 0.2895
+2025-10-28 10:54:44,982 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 10:54:44,982 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 10:54:44,982 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 10:54:44,984 - INFO - ✅ 优化器状态已恢复
+2025-10-28 10:54:44,984 - INFO - 开始训练... 从epoch 1开始
+2025-10-28 10:55:03,762 - INFO - Epoch 2/200: Train Loss: 0.5180, Val Loss: 0.5948, Raw IoU: 0.2884, Raw Dice: 0.4476, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:55:21,648 - INFO - Epoch 3/200: Train Loss: 0.5229, Val Loss: 0.5866, Raw IoU: 0.2927, Raw Dice: 0.4528, LR: 2.50e-05, Best IoU: 0.2901
+2025-10-28 10:55:21,650 - INFO - 删除之前的最佳模型
+2025-10-28 10:55:21,705 - INFO - 🚀 保存最佳模型，验证IoU: 0.2927
+2025-10-28 10:55:39,712 - INFO - Epoch 4/200: Train Loss: 0.5375, Val Loss: 0.5959, Raw IoU: 0.2901, Raw Dice: 0.4498, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:55:57,503 - INFO - Epoch 5/200: Train Loss: 0.5276, Val Loss: 0.5967, Raw IoU: 0.2878, Raw Dice: 0.4469, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:56:15,642 - INFO - Epoch 6/200: Train Loss: 0.5289, Val Loss: 0.5939, Raw IoU: 0.2897, Raw Dice: 0.4493, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:56:33,401 - INFO - Epoch 7/200: Train Loss: 0.5318, Val Loss: 0.5930, Raw IoU: 0.2914, Raw Dice: 0.4513, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:56:51,483 - INFO - Epoch 8/200: Train Loss: 0.5327, Val Loss: 0.5966, Raw IoU: 0.2875, Raw Dice: 0.4466, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:57:09,336 - INFO - Epoch 9/200: Train Loss: 0.5344, Val Loss: 0.5942, Raw IoU: 0.2890, Raw Dice: 0.4485, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:57:27,763 - INFO - Epoch 10/200: Train Loss: 0.5286, Val Loss: 0.5954, Raw IoU: 0.2871, Raw Dice: 0.4461, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:57:45,894 - INFO - Epoch 11/200: Train Loss: 0.5304, Val Loss: 0.5932, Raw IoU: 0.2886, Raw Dice: 0.4479, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:58:03,671 - INFO - Epoch 12/200: Train Loss: 0.5242, Val Loss: 0.5974, Raw IoU: 0.2848, Raw Dice: 0.4434, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:58:21,770 - INFO - Epoch 13/200: Train Loss: 0.5248, Val Loss: 0.5970, Raw IoU: 0.2850, Raw Dice: 0.4436, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:58:39,686 - INFO - Epoch 14/200: Train Loss: 0.5247, Val Loss: 0.5899, Raw IoU: 0.2913, Raw Dice: 0.4512, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:58:57,610 - INFO - Epoch 15/200: Train Loss: 0.5218, Val Loss: 0.5909, Raw IoU: 0.2907, Raw Dice: 0.4505, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:59:15,769 - INFO - Epoch 16/200: Train Loss: 0.5235, Val Loss: 0.5929, Raw IoU: 0.2892, Raw Dice: 0.4487, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:59:33,494 - INFO - Epoch 17/200: Train Loss: 0.5256, Val Loss: 0.5921, Raw IoU: 0.2909, Raw Dice: 0.4506, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 10:59:51,547 - INFO - Epoch 18/200: Train Loss: 0.5245, Val Loss: 0.5925, Raw IoU: 0.2891, Raw Dice: 0.4485, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:00:09,443 - INFO - Epoch 19/200: Train Loss: 0.5220, Val Loss: 0.5929, Raw IoU: 0.2875, Raw Dice: 0.4467, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:00:27,264 - INFO - Epoch 20/200: Train Loss: 0.5252, Val Loss: 0.5901, Raw IoU: 0.2919, Raw Dice: 0.4519, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:00:27,270 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 11:00:29,566 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 11:00:34,399 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_20.png
+2025-10-28 11:00:52,263 - INFO - Epoch 21/200: Train Loss: 0.5217, Val Loss: 0.5911, Raw IoU: 0.2899, Raw Dice: 0.4495, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:01:09,972 - INFO - Epoch 22/200: Train Loss: 0.5175, Val Loss: 0.5892, Raw IoU: 0.2905, Raw Dice: 0.4502, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:01:27,859 - INFO - Epoch 23/200: Train Loss: 0.5258, Val Loss: 0.5903, Raw IoU: 0.2912, Raw Dice: 0.4511, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:01:45,477 - INFO - Epoch 24/200: Train Loss: 0.5209, Val Loss: 0.5924, Raw IoU: 0.2886, Raw Dice: 0.4479, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:02:03,451 - INFO - Epoch 25/200: Train Loss: 0.5215, Val Loss: 0.5943, Raw IoU: 0.2855, Raw Dice: 0.4442, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:02:21,377 - INFO - Epoch 26/200: Train Loss: 0.5190, Val Loss: 0.5950, Raw IoU: 0.2846, Raw Dice: 0.4431, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:02:39,055 - INFO - Epoch 27/200: Train Loss: 0.5194, Val Loss: 0.5936, Raw IoU: 0.2856, Raw Dice: 0.4443, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:02:57,002 - INFO - Epoch 28/200: Train Loss: 0.5200, Val Loss: 0.5916, Raw IoU: 0.2874, Raw Dice: 0.4464, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:03:14,599 - INFO - Epoch 29/200: Train Loss: 0.5183, Val Loss: 0.5924, Raw IoU: 0.2861, Raw Dice: 0.4449, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:03:33,133 - INFO - Epoch 30/200: Train Loss: 0.5160, Val Loss: 0.5906, Raw IoU: 0.2870, Raw Dice: 0.4460, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:03:51,129 - INFO - Epoch 31/200: Train Loss: 0.5107, Val Loss: 0.5913, Raw IoU: 0.2859, Raw Dice: 0.4446, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:04:09,049 - INFO - Epoch 32/200: Train Loss: 0.5128, Val Loss: 0.5916, Raw IoU: 0.2856, Raw Dice: 0.4443, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:04:27,270 - INFO - Epoch 33/200: Train Loss: 0.5189, Val Loss: 0.5918, Raw IoU: 0.2886, Raw Dice: 0.4480, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:04:45,240 - INFO - Epoch 34/200: Train Loss: 0.5155, Val Loss: 0.5940, Raw IoU: 0.2839, Raw Dice: 0.4423, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:05:03,169 - INFO - Epoch 35/200: Train Loss: 0.5167, Val Loss: 0.5919, Raw IoU: 0.2856, Raw Dice: 0.4443, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:05:20,973 - INFO - Epoch 36/200: Train Loss: 0.5162, Val Loss: 0.5946, Raw IoU: 0.2844, Raw Dice: 0.4429, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:05:39,269 - INFO - Epoch 37/200: Train Loss: 0.5158, Val Loss: 0.5924, Raw IoU: 0.2848, Raw Dice: 0.4434, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:05:57,221 - INFO - Epoch 38/200: Train Loss: 0.5158, Val Loss: 0.5914, Raw IoU: 0.2871, Raw Dice: 0.4461, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:06:14,855 - INFO - Epoch 39/200: Train Loss: 0.5147, Val Loss: 0.5940, Raw IoU: 0.2848, Raw Dice: 0.4433, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:06:33,402 - INFO - Epoch 40/200: Train Loss: 0.5192, Val Loss: 0.5929, Raw IoU: 0.2849, Raw Dice: 0.4435, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:06:33,406 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 11:06:35,719 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 11:06:40,604 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_40.png
+2025-10-28 11:06:58,428 - INFO - Epoch 41/200: Train Loss: 0.5169, Val Loss: 0.5912, Raw IoU: 0.2865, Raw Dice: 0.4453, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:07:16,865 - INFO - Epoch 42/200: Train Loss: 0.5103, Val Loss: 0.5901, Raw IoU: 0.2862, Raw Dice: 0.4450, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:07:34,772 - INFO - Epoch 43/200: Train Loss: 0.5149, Val Loss: 0.5915, Raw IoU: 0.2866, Raw Dice: 0.4455, LR: 1.75e-05, Best IoU: 0.2927
+2025-10-28 11:17:55,785 - INFO - === 开始训练 ===
+2025-10-28 11:17:55,785 - INFO - 设备: cuda
+2025-10-28 11:17:55,785 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 11:17:55,785 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 11:17:55,785 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 11:17:55,785 - INFO - 使用后处理: False
+2025-10-28 11:17:56,020 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints6-cbam-small/best_model.pth
+2025-10-28 11:17:56,020 - INFO - 检查点中的epoch: 2
+2025-10-28 11:17:56,020 - INFO - 检查点中的最佳IoU: 0.2927
+2025-10-28 11:17:56,020 - INFO - 检查点中的最佳后处理IoU: 0.2927
+2025-10-28 11:17:56,020 - INFO - 检查数据集结构:
+2025-10-28 11:17:56,020 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 11:17:56,020 - INFO -     包含 4 个文件/文件夹
+2025-10-28 11:17:56,020 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 11:17:56,020 - INFO -     包含 573 个文件/文件夹
+2025-10-28 11:17:56,020 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 11:17:56,021 - INFO -     包含 573 个文件/文件夹
+2025-10-28 11:17:56,021 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 11:17:56,021 - INFO -     包含 4 个文件/文件夹
+2025-10-28 11:17:56,021 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 11:17:56,021 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 11:17:56,021 - INFO - 准备数据加载器...
+2025-10-28 11:17:56,022 - INFO - 训练集样本数: 429
+2025-10-28 11:17:56,022 - INFO - 验证集样本数: 142
+2025-10-28 11:17:56,245 - INFO - 初始化轻量级模型...
+2025-10-28 11:17:56,286 - INFO - ✅ 成功加载检查点，从 epoch 3 继续训练
+2025-10-28 11:17:56,287 - INFO - 之前最佳 IoU: 0.2927
+2025-10-28 11:17:56,287 - INFO - 之前最佳后处理 IoU: 0.2927
+2025-10-28 11:17:56,288 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 11:17:56,288 - INFO - 使用Tversky损失函数 (alpha=0.7, beta=0.3)
+2025-10-28 11:17:56,288 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 11:17:56,289 - INFO - ✅ 优化器状态已恢复
+2025-10-28 11:17:56,290 - INFO - ✅ 训练历史已恢复: 2 个epoch记录
+2025-10-28 11:17:56,290 - INFO - 开始训练... 从epoch 3开始
+2025-10-28 11:18:14,886 - INFO - Epoch 4/200: Train Loss: 0.5038, Val Loss: 0.5773, Raw IoU: 0.2879, Raw Dice: 0.4471, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:18:32,614 - INFO - Epoch 5/200: Train Loss: 0.5078, Val Loss: 0.5740, Raw IoU: 0.2910, Raw Dice: 0.4508, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:18:51,468 - INFO - Epoch 6/200: Train Loss: 0.5355, Val Loss: 0.5755, Raw IoU: 0.2896, Raw Dice: 0.4491, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:19:09,400 - INFO - Epoch 7/200: Train Loss: 0.5255, Val Loss: 0.5771, Raw IoU: 0.2870, Raw Dice: 0.4460, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:19:27,567 - INFO - Epoch 8/200: Train Loss: 0.5271, Val Loss: 0.5728, Raw IoU: 0.2907, Raw Dice: 0.4505, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:19:45,285 - INFO - Epoch 9/200: Train Loss: 0.5306, Val Loss: 0.5717, Raw IoU: 0.2928, Raw Dice: 0.4529, LR: 2.50e-05, Best IoU: 0.2927
+2025-10-28 11:19:45,287 - INFO - 删除之前的最佳模型
+2025-10-28 11:19:45,341 - INFO - 🚀 保存最佳模型，验证IoU: 0.2928
+2025-10-28 11:20:03,072 - INFO - Epoch 10/200: Train Loss: 0.5313, Val Loss: 0.5759, Raw IoU: 0.2886, Raw Dice: 0.4479, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:20:20,862 - INFO - Epoch 11/200: Train Loss: 0.5330, Val Loss: 0.5724, Raw IoU: 0.2901, Raw Dice: 0.4497, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:20:39,327 - INFO - Epoch 12/200: Train Loss: 0.5272, Val Loss: 0.5749, Raw IoU: 0.2879, Raw Dice: 0.4471, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:20:57,527 - INFO - Epoch 13/200: Train Loss: 0.5292, Val Loss: 0.5718, Raw IoU: 0.2902, Raw Dice: 0.4498, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:21:15,624 - INFO - Epoch 14/200: Train Loss: 0.5232, Val Loss: 0.5761, Raw IoU: 0.2866, Raw Dice: 0.4455, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:21:34,641 - INFO - Epoch 15/200: Train Loss: 0.5237, Val Loss: 0.5755, Raw IoU: 0.2866, Raw Dice: 0.4456, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:21:52,659 - INFO - Epoch 16/200: Train Loss: 0.5236, Val Loss: 0.5679, Raw IoU: 0.2926, Raw Dice: 0.4527, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:22:10,612 - INFO - Epoch 17/200: Train Loss: 0.5210, Val Loss: 0.5686, Raw IoU: 0.2924, Raw Dice: 0.4525, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:22:28,739 - INFO - Epoch 18/200: Train Loss: 0.5227, Val Loss: 0.5707, Raw IoU: 0.2911, Raw Dice: 0.4510, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:22:46,351 - INFO - Epoch 19/200: Train Loss: 0.5248, Val Loss: 0.5686, Raw IoU: 0.2928, Raw Dice: 0.4530, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:23:04,152 - INFO - Epoch 20/200: Train Loss: 0.5237, Val Loss: 0.5701, Raw IoU: 0.2904, Raw Dice: 0.4501, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:23:04,157 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 11:23:06,478 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 11:23:11,298 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_20.png
+2025-10-28 11:23:28,861 - INFO - Epoch 21/200: Train Loss: 0.5268, Val Loss: 0.5714, Raw IoU: 0.2889, Raw Dice: 0.4483, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:23:46,578 - INFO - Epoch 22/200: Train Loss: 0.5218, Val Loss: 0.5728, Raw IoU: 0.2882, Raw Dice: 0.4474, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:24:04,255 - INFO - Epoch 23/200: Train Loss: 0.5201, Val Loss: 0.5712, Raw IoU: 0.2895, Raw Dice: 0.4490, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:24:21,831 - INFO - Epoch 24/200: Train Loss: 0.5164, Val Loss: 0.5668, Raw IoU: 0.2930, Raw Dice: 0.4532, LR: 2.50e-05, Best IoU: 0.2928
+2025-10-28 11:24:21,834 - INFO - 删除之前的最佳模型
+2025-10-28 11:24:21,889 - INFO - 🚀 保存最佳模型，验证IoU: 0.2930
+2025-10-28 11:24:39,617 - INFO - Epoch 25/200: Train Loss: 0.5256, Val Loss: 0.5678, Raw IoU: 0.2928, Raw Dice: 0.4530, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:24:57,143 - INFO - Epoch 26/200: Train Loss: 0.5200, Val Loss: 0.5700, Raw IoU: 0.2906, Raw Dice: 0.4503, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:25:14,764 - INFO - Epoch 27/200: Train Loss: 0.5205, Val Loss: 0.5705, Raw IoU: 0.2886, Raw Dice: 0.4480, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:25:32,598 - INFO - Epoch 28/200: Train Loss: 0.5181, Val Loss: 0.5724, Raw IoU: 0.2874, Raw Dice: 0.4465, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:25:51,866 - INFO - Epoch 29/200: Train Loss: 0.5186, Val Loss: 0.5706, Raw IoU: 0.2885, Raw Dice: 0.4478, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:26:09,801 - INFO - Epoch 30/200: Train Loss: 0.5192, Val Loss: 0.5700, Raw IoU: 0.2888, Raw Dice: 0.4482, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:26:27,381 - INFO - Epoch 31/200: Train Loss: 0.5176, Val Loss: 0.5710, Raw IoU: 0.2884, Raw Dice: 0.4476, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:26:45,602 - INFO - Epoch 32/200: Train Loss: 0.5161, Val Loss: 0.5685, Raw IoU: 0.2898, Raw Dice: 0.4493, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:27:03,352 - INFO - Epoch 33/200: Train Loss: 0.5105, Val Loss: 0.5705, Raw IoU: 0.2883, Raw Dice: 0.4476, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:27:21,288 - INFO - Epoch 34/200: Train Loss: 0.5134, Val Loss: 0.5711, Raw IoU: 0.2866, Raw Dice: 0.4455, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:27:39,290 - INFO - Epoch 35/200: Train Loss: 0.5186, Val Loss: 0.5665, Raw IoU: 0.2929, Raw Dice: 0.4531, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:27:56,752 - INFO - Epoch 36/200: Train Loss: 0.5154, Val Loss: 0.5729, Raw IoU: 0.2851, Raw Dice: 0.4437, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:28:14,563 - INFO - Epoch 37/200: Train Loss: 0.5167, Val Loss: 0.5710, Raw IoU: 0.2863, Raw Dice: 0.4452, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:28:32,286 - INFO - Epoch 38/200: Train Loss: 0.5160, Val Loss: 0.5739, Raw IoU: 0.2857, Raw Dice: 0.4444, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:28:49,862 - INFO - Epoch 39/200: Train Loss: 0.5159, Val Loss: 0.5713, Raw IoU: 0.2862, Raw Dice: 0.4450, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:29:07,680 - INFO - Epoch 40/200: Train Loss: 0.5161, Val Loss: 0.5694, Raw IoU: 0.2885, Raw Dice: 0.4478, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:29:07,684 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 11:29:09,991 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 11:29:14,891 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_40.png
+2025-10-28 11:29:32,304 - INFO - Epoch 41/200: Train Loss: 0.5122, Val Loss: 0.5722, Raw IoU: 0.2853, Raw Dice: 0.4440, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:29:50,105 - INFO - Epoch 42/200: Train Loss: 0.5170, Val Loss: 0.5715, Raw IoU: 0.2865, Raw Dice: 0.4455, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:30:08,054 - INFO - Epoch 43/200: Train Loss: 0.5160, Val Loss: 0.5694, Raw IoU: 0.2884, Raw Dice: 0.4477, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:30:25,774 - INFO - Epoch 44/200: Train Loss: 0.5095, Val Loss: 0.5677, Raw IoU: 0.2881, Raw Dice: 0.4474, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:30:43,445 - INFO - Epoch 45/200: Train Loss: 0.5147, Val Loss: 0.5707, Raw IoU: 0.2873, Raw Dice: 0.4463, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:31:01,014 - INFO - Epoch 46/200: Train Loss: 0.5167, Val Loss: 0.5717, Raw IoU: 0.2858, Raw Dice: 0.4445, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:31:18,695 - INFO - Epoch 47/200: Train Loss: 0.5125, Val Loss: 0.5688, Raw IoU: 0.2872, Raw Dice: 0.4462, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:31:36,199 - INFO - Epoch 48/200: Train Loss: 0.5123, Val Loss: 0.5714, Raw IoU: 0.2848, Raw Dice: 0.4433, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:31:54,032 - INFO - Epoch 49/200: Train Loss: 0.5153, Val Loss: 0.5698, Raw IoU: 0.2862, Raw Dice: 0.4451, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 11:32:12,075 - INFO - Epoch 50/200: Train Loss: 0.5159, Val Loss: 0.5721, Raw IoU: 0.2841, Raw Dice: 0.4424, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:32:12,075 - INFO - 训练进度: 50/200, 当前最佳验证IoU: 0.2930
+2025-10-28 11:32:29,426 - INFO - Epoch 51/200: Train Loss: 0.5078, Val Loss: 0.5695, Raw IoU: 0.2870, Raw Dice: 0.4460, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:32:47,111 - INFO - Epoch 52/200: Train Loss: 0.4985, Val Loss: 0.5757, Raw IoU: 0.2805, Raw Dice: 0.4381, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:33:04,719 - INFO - Epoch 53/200: Train Loss: 0.5177, Val Loss: 0.5671, Raw IoU: 0.2891, Raw Dice: 0.4485, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:33:22,417 - INFO - Epoch 54/200: Train Loss: 0.5058, Val Loss: 0.5706, Raw IoU: 0.2854, Raw Dice: 0.4441, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:33:40,112 - INFO - Epoch 55/200: Train Loss: 0.5035, Val Loss: 0.5712, Raw IoU: 0.2852, Raw Dice: 0.4439, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:33:57,520 - INFO - Epoch 56/200: Train Loss: 0.5064, Val Loss: 0.5683, Raw IoU: 0.2872, Raw Dice: 0.4463, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:34:15,244 - INFO - Epoch 57/200: Train Loss: 0.5112, Val Loss: 0.5714, Raw IoU: 0.2852, Raw Dice: 0.4438, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:34:33,119 - INFO - Epoch 58/200: Train Loss: 0.5129, Val Loss: 0.5693, Raw IoU: 0.2866, Raw Dice: 0.4455, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:34:50,875 - INFO - Epoch 59/200: Train Loss: 0.5057, Val Loss: 0.5697, Raw IoU: 0.2854, Raw Dice: 0.4440, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:35:08,570 - INFO - Epoch 60/200: Train Loss: 0.5045, Val Loss: 0.5671, Raw IoU: 0.2894, Raw Dice: 0.4489, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:35:08,574 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 11:35:10,799 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 11:35:15,599 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_60.png
+2025-10-28 11:35:33,442 - INFO - Epoch 61/200: Train Loss: 0.5144, Val Loss: 0.5665, Raw IoU: 0.2890, Raw Dice: 0.4484, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:35:50,946 - INFO - Epoch 62/200: Train Loss: 0.5073, Val Loss: 0.5709, Raw IoU: 0.2836, Raw Dice: 0.4419, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:36:08,322 - INFO - Epoch 63/200: Train Loss: 0.5122, Val Loss: 0.5672, Raw IoU: 0.2873, Raw Dice: 0.4463, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:36:25,946 - INFO - Epoch 64/200: Train Loss: 0.5021, Val Loss: 0.5678, Raw IoU: 0.2867, Raw Dice: 0.4457, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:36:43,459 - INFO - Epoch 65/200: Train Loss: 0.5042, Val Loss: 0.5694, Raw IoU: 0.2854, Raw Dice: 0.4441, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:37:01,080 - INFO - Epoch 66/200: Train Loss: 0.5093, Val Loss: 0.5702, Raw IoU: 0.2855, Raw Dice: 0.4441, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:37:18,772 - INFO - Epoch 67/200: Train Loss: 0.5005, Val Loss: 0.5694, Raw IoU: 0.2853, Raw Dice: 0.4440, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:37:36,235 - INFO - Epoch 68/200: Train Loss: 0.4967, Val Loss: 0.5716, Raw IoU: 0.2834, Raw Dice: 0.4417, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:37:53,828 - INFO - Epoch 69/200: Train Loss: 0.5027, Val Loss: 0.5714, Raw IoU: 0.2837, Raw Dice: 0.4420, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:38:11,152 - INFO - Epoch 70/200: Train Loss: 0.5046, Val Loss: 0.5698, Raw IoU: 0.2852, Raw Dice: 0.4438, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:38:28,653 - INFO - Epoch 71/200: Train Loss: 0.5069, Val Loss: 0.5696, Raw IoU: 0.2850, Raw Dice: 0.4436, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:38:46,161 - INFO - Epoch 72/200: Train Loss: 0.5039, Val Loss: 0.5709, Raw IoU: 0.2833, Raw Dice: 0.4415, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:39:03,479 - INFO - Epoch 73/200: Train Loss: 0.5055, Val Loss: 0.5679, Raw IoU: 0.2864, Raw Dice: 0.4453, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:39:21,095 - INFO - Epoch 74/200: Train Loss: 0.5041, Val Loss: 0.5699, Raw IoU: 0.2845, Raw Dice: 0.4430, LR: 1.75e-05, Best IoU: 0.2930
+2025-10-28 11:39:21,096 - INFO - 早停机制触发: 50个epoch未改善
+2025-10-28 11:39:21,096 - INFO - 最终最佳验证IoU: 0.2930
+2025-10-28 11:39:21,096 - INFO - 训练总时间: 0h 21m 24s
+2025-10-28 11:39:21,100 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 11:39:23,431 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 11:39:23,431 - INFO - 训练完成! 最佳原始验证IoU: 0.2930
+2025-10-28 12:25:42,710 - INFO - === 开始训练 ===
+2025-10-28 12:25:42,710 - INFO - 设备: cuda
+2025-10-28 12:25:42,710 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 12:25:42,710 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 12:25:42,710 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 12:25:42,710 - INFO - 使用后处理: False
+2025-10-28 12:25:42,942 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints6-cbam-small/best_model.pth
+2025-10-28 12:25:42,942 - INFO - 检查点中的epoch: 23
+2025-10-28 12:25:42,942 - INFO - 检查点中的最佳IoU: 0.2930
+2025-10-28 12:25:42,942 - INFO - 检查点中的最佳后处理IoU: 0.2930
+2025-10-28 12:25:42,942 - INFO - 检查数据集结构:
+2025-10-28 12:25:42,942 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 12:25:42,942 - INFO -     包含 4 个文件/文件夹
+2025-10-28 12:25:42,943 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 12:25:42,943 - INFO -     包含 573 个文件/文件夹
+2025-10-28 12:25:42,943 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 12:25:42,943 - INFO -     包含 573 个文件/文件夹
+2025-10-28 12:25:42,943 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 12:25:42,943 - INFO -     包含 4 个文件/文件夹
+2025-10-28 12:25:42,943 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 12:25:42,943 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 12:25:42,943 - INFO - 准备数据加载器...
+2025-10-28 12:25:42,944 - INFO - 训练集样本数: 429
+2025-10-28 12:25:42,945 - INFO - 验证集样本数: 142
+2025-10-28 12:25:43,152 - INFO - 初始化轻量级模型...
+2025-10-28 12:25:43,191 - INFO - ✅ 成功加载检查点，从 epoch 24 继续训练
+2025-10-28 12:25:43,192 - INFO - 之前最佳 IoU: 0.2930
+2025-10-28 12:25:43,192 - INFO - 之前最佳后处理 IoU: 0.2930
+2025-10-28 12:25:43,193 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 12:25:43,193 - INFO - 使用Tversky损失函数 (alpha=0.5, beta=0.5)
+2025-10-28 12:25:43,193 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 12:25:43,194 - INFO - ✅ 优化器状态已恢复
+2025-10-28 12:25:43,195 - INFO - ✅ 训练历史已恢复: 23 个epoch记录
+2025-10-28 12:25:43,195 - INFO - 开始训练... 从epoch 24开始
+2025-10-28 12:26:02,016 - INFO - Epoch 25/200: Train Loss: 0.4779, Val Loss: 0.5569, Raw IoU: 0.2936, Raw Dice: 0.4539, LR: 2.50e-05, Best IoU: 0.2930
+2025-10-28 12:26:02,018 - INFO - 删除之前的最佳模型
+2025-10-28 12:26:02,080 - INFO - 🚀 保存最佳模型，验证IoU: 0.2936
+2025-10-28 12:26:20,340 - INFO - Epoch 26/200: Train Loss: 0.4768, Val Loss: 0.5558, Raw IoU: 0.2936, Raw Dice: 0.4539, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:26:38,073 - INFO - Epoch 27/200: Train Loss: 0.4981, Val Loss: 0.5599, Raw IoU: 0.2896, Raw Dice: 0.4492, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:26:56,095 - INFO - Epoch 28/200: Train Loss: 0.4915, Val Loss: 0.5586, Raw IoU: 0.2905, Raw Dice: 0.4502, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:27:14,034 - INFO - Epoch 29/200: Train Loss: 0.4950, Val Loss: 0.5548, Raw IoU: 0.2933, Raw Dice: 0.4536, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:27:32,070 - INFO - Epoch 30/200: Train Loss: 0.4976, Val Loss: 0.5560, Raw IoU: 0.2928, Raw Dice: 0.4530, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:27:50,128 - INFO - Epoch 31/200: Train Loss: 0.4992, Val Loss: 0.5605, Raw IoU: 0.2889, Raw Dice: 0.4483, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:28:07,898 - INFO - Epoch 32/200: Train Loss: 0.5010, Val Loss: 0.5581, Raw IoU: 0.2905, Raw Dice: 0.4502, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:28:25,963 - INFO - Epoch 33/200: Train Loss: 0.4950, Val Loss: 0.5610, Raw IoU: 0.2883, Raw Dice: 0.4476, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:28:43,756 - INFO - Epoch 34/200: Train Loss: 0.4985, Val Loss: 0.5568, Raw IoU: 0.2921, Raw Dice: 0.4522, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:29:02,168 - INFO - Epoch 35/200: Train Loss: 0.4930, Val Loss: 0.5598, Raw IoU: 0.2893, Raw Dice: 0.4488, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:29:20,184 - INFO - Epoch 36/200: Train Loss: 0.4946, Val Loss: 0.5605, Raw IoU: 0.2883, Raw Dice: 0.4475, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:29:38,029 - INFO - Epoch 37/200: Train Loss: 0.4945, Val Loss: 0.5523, Raw IoU: 0.2942, Raw Dice: 0.4546, LR: 2.50e-05, Best IoU: 0.2936
+2025-10-28 12:29:38,031 - INFO - 删除之前的最佳模型
+2025-10-28 12:29:38,084 - INFO - 🚀 保存最佳模型，验证IoU: 0.2942
+2025-10-28 12:29:56,255 - INFO - Epoch 38/200: Train Loss: 0.4913, Val Loss: 0.5528, Raw IoU: 0.2942, Raw Dice: 0.4546, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:30:14,249 - INFO - Epoch 39/200: Train Loss: 0.4926, Val Loss: 0.5554, Raw IoU: 0.2920, Raw Dice: 0.4521, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:30:32,558 - INFO - Epoch 40/200: Train Loss: 0.4954, Val Loss: 0.5536, Raw IoU: 0.2934, Raw Dice: 0.4537, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:30:32,564 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 12:30:34,980 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 12:30:39,766 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_40.png
+2025-10-28 12:30:57,672 - INFO - Epoch 41/200: Train Loss: 0.4994, Val Loss: 0.5553, Raw IoU: 0.2914, Raw Dice: 0.4513, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:31:15,772 - INFO - Epoch 42/200: Train Loss: 0.4977, Val Loss: 0.5570, Raw IoU: 0.2904, Raw Dice: 0.4501, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:31:33,720 - INFO - Epoch 43/200: Train Loss: 0.4931, Val Loss: 0.5587, Raw IoU: 0.2889, Raw Dice: 0.4482, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:31:51,474 - INFO - Epoch 44/200: Train Loss: 0.4923, Val Loss: 0.5572, Raw IoU: 0.2901, Raw Dice: 0.4497, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:32:09,575 - INFO - Epoch 45/200: Train Loss: 0.4885, Val Loss: 0.5530, Raw IoU: 0.2933, Raw Dice: 0.4536, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:32:28,191 - INFO - Epoch 46/200: Train Loss: 0.5045, Val Loss: 0.5537, Raw IoU: 0.2930, Raw Dice: 0.4532, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:32:45,962 - INFO - Epoch 47/200: Train Loss: 0.4983, Val Loss: 0.5551, Raw IoU: 0.2915, Raw Dice: 0.4514, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:33:03,813 - INFO - Epoch 48/200: Train Loss: 0.4995, Val Loss: 0.5542, Raw IoU: 0.2918, Raw Dice: 0.4517, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:33:22,506 - INFO - Epoch 49/200: Train Loss: 0.4974, Val Loss: 0.5557, Raw IoU: 0.2902, Raw Dice: 0.4498, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:33:40,385 - INFO - Epoch 50/200: Train Loss: 0.4977, Val Loss: 0.5547, Raw IoU: 0.2913, Raw Dice: 0.4511, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:33:40,385 - INFO - 训练进度: 50/200, 当前最佳验证IoU: 0.2942
+2025-10-28 12:33:58,885 - INFO - Epoch 51/200: Train Loss: 0.4983, Val Loss: 0.5528, Raw IoU: 0.2930, Raw Dice: 0.4532, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:34:18,182 - INFO - Epoch 52/200: Train Loss: 0.4958, Val Loss: 0.5559, Raw IoU: 0.2912, Raw Dice: 0.4511, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:34:36,244 - INFO - Epoch 53/200: Train Loss: 0.4962, Val Loss: 0.5533, Raw IoU: 0.2930, Raw Dice: 0.4532, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:34:55,264 - INFO - Epoch 54/200: Train Loss: 0.4891, Val Loss: 0.5548, Raw IoU: 0.2916, Raw Dice: 0.4516, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:35:12,991 - INFO - Epoch 55/200: Train Loss: 0.4928, Val Loss: 0.5552, Raw IoU: 0.2913, Raw Dice: 0.4512, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:35:31,218 - INFO - Epoch 56/200: Train Loss: 0.4980, Val Loss: 0.5507, Raw IoU: 0.2945, Raw Dice: 0.4550, LR: 2.50e-05, Best IoU: 0.2942
+2025-10-28 12:35:31,221 - INFO - 删除之前的最佳模型
+2025-10-28 12:35:31,279 - INFO - 🚀 保存最佳模型，验证IoU: 0.2945
+2025-10-28 12:35:49,300 - INFO - Epoch 57/200: Train Loss: 0.4939, Val Loss: 0.5572, Raw IoU: 0.2886, Raw Dice: 0.4479, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:36:07,719 - INFO - Epoch 58/200: Train Loss: 0.4970, Val Loss: 0.5554, Raw IoU: 0.2902, Raw Dice: 0.4498, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:36:26,055 - INFO - Epoch 59/200: Train Loss: 0.4969, Val Loss: 0.5572, Raw IoU: 0.2893, Raw Dice: 0.4488, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:36:44,992 - INFO - Epoch 60/200: Train Loss: 0.4956, Val Loss: 0.5544, Raw IoU: 0.2914, Raw Dice: 0.4513, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:36:44,998 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 12:36:47,254 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 12:36:52,290 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_60.png
+2025-10-28 12:37:11,616 - INFO - Epoch 61/200: Train Loss: 0.4939, Val Loss: 0.5545, Raw IoU: 0.2920, Raw Dice: 0.4520, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:37:30,849 - INFO - Epoch 62/200: Train Loss: 0.4921, Val Loss: 0.5573, Raw IoU: 0.2897, Raw Dice: 0.4492, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:37:48,657 - INFO - Epoch 63/200: Train Loss: 0.4965, Val Loss: 0.5573, Raw IoU: 0.2887, Raw Dice: 0.4481, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:38:06,480 - INFO - Epoch 64/200: Train Loss: 0.4962, Val Loss: 0.5537, Raw IoU: 0.2930, Raw Dice: 0.4532, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:38:25,162 - INFO - Epoch 65/200: Train Loss: 0.4901, Val Loss: 0.5533, Raw IoU: 0.2916, Raw Dice: 0.4516, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:38:42,810 - INFO - Epoch 66/200: Train Loss: 0.4954, Val Loss: 0.5543, Raw IoU: 0.2912, Raw Dice: 0.4510, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:39:01,246 - INFO - Epoch 67/200: Train Loss: 0.4957, Val Loss: 0.5548, Raw IoU: 0.2898, Raw Dice: 0.4494, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:39:18,989 - INFO - Epoch 68/200: Train Loss: 0.4934, Val Loss: 0.5538, Raw IoU: 0.2910, Raw Dice: 0.4508, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:39:36,688 - INFO - Epoch 69/200: Train Loss: 0.4922, Val Loss: 0.5553, Raw IoU: 0.2898, Raw Dice: 0.4493, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:39:54,502 - INFO - Epoch 70/200: Train Loss: 0.4971, Val Loss: 0.5544, Raw IoU: 0.2908, Raw Dice: 0.4506, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:40:12,048 - INFO - Epoch 71/200: Train Loss: 0.4965, Val Loss: 0.5583, Raw IoU: 0.2861, Raw Dice: 0.4449, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:40:29,757 - INFO - Epoch 72/200: Train Loss: 0.4886, Val Loss: 0.5543, Raw IoU: 0.2910, Raw Dice: 0.4508, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:40:47,276 - INFO - Epoch 73/200: Train Loss: 0.4803, Val Loss: 0.5604, Raw IoU: 0.2862, Raw Dice: 0.4450, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:41:04,968 - INFO - Epoch 74/200: Train Loss: 0.4988, Val Loss: 0.5515, Raw IoU: 0.2920, Raw Dice: 0.4520, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:41:22,764 - INFO - Epoch 75/200: Train Loss: 0.4872, Val Loss: 0.5585, Raw IoU: 0.2860, Raw Dice: 0.4448, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:41:40,313 - INFO - Epoch 76/200: Train Loss: 0.4846, Val Loss: 0.5560, Raw IoU: 0.2883, Raw Dice: 0.4475, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:41:58,165 - INFO - Epoch 77/200: Train Loss: 0.4879, Val Loss: 0.5550, Raw IoU: 0.2885, Raw Dice: 0.4478, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:42:15,748 - INFO - Epoch 78/200: Train Loss: 0.4938, Val Loss: 0.5562, Raw IoU: 0.2887, Raw Dice: 0.4480, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:42:33,762 - INFO - Epoch 79/200: Train Loss: 0.4944, Val Loss: 0.5541, Raw IoU: 0.2899, Raw Dice: 0.4494, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:42:51,307 - INFO - Epoch 80/200: Train Loss: 0.4863, Val Loss: 0.5559, Raw IoU: 0.2887, Raw Dice: 0.4480, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:42:51,312 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 12:42:53,551 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 12:42:58,466 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_80.png
+2025-10-28 12:43:16,190 - INFO - Epoch 81/200: Train Loss: 0.4955, Val Loss: 0.5552, Raw IoU: 0.2893, Raw Dice: 0.4488, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 12:43:33,910 - INFO - Epoch 82/200: Train Loss: 0.4954, Val Loss: 0.5531, Raw IoU: 0.2906, Raw Dice: 0.4503, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:43:51,627 - INFO - Epoch 83/200: Train Loss: 0.4887, Val Loss: 0.5559, Raw IoU: 0.2884, Raw Dice: 0.4477, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:44:09,348 - INFO - Epoch 84/200: Train Loss: 0.4942, Val Loss: 0.5538, Raw IoU: 0.2895, Raw Dice: 0.4490, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:44:26,715 - INFO - Epoch 85/200: Train Loss: 0.4834, Val Loss: 0.5551, Raw IoU: 0.2888, Raw Dice: 0.4482, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:44:44,703 - INFO - Epoch 86/200: Train Loss: 0.4861, Val Loss: 0.5551, Raw IoU: 0.2897, Raw Dice: 0.4492, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:45:02,402 - INFO - Epoch 87/200: Train Loss: 0.4890, Val Loss: 0.5558, Raw IoU: 0.2883, Raw Dice: 0.4475, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:45:20,118 - INFO - Epoch 88/200: Train Loss: 0.4810, Val Loss: 0.5558, Raw IoU: 0.2885, Raw Dice: 0.4478, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:45:37,757 - INFO - Epoch 89/200: Train Loss: 0.4769, Val Loss: 0.5566, Raw IoU: 0.2879, Raw Dice: 0.4471, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:45:55,466 - INFO - Epoch 90/200: Train Loss: 0.4836, Val Loss: 0.5560, Raw IoU: 0.2888, Raw Dice: 0.4482, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:46:13,426 - INFO - Epoch 91/200: Train Loss: 0.4852, Val Loss: 0.5537, Raw IoU: 0.2897, Raw Dice: 0.4493, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:46:30,938 - INFO - Epoch 92/200: Train Loss: 0.4884, Val Loss: 0.5533, Raw IoU: 0.2895, Raw Dice: 0.4490, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:46:48,737 - INFO - Epoch 93/200: Train Loss: 0.4842, Val Loss: 0.5550, Raw IoU: 0.2884, Raw Dice: 0.4477, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:47:06,393 - INFO - Epoch 94/200: Train Loss: 0.4856, Val Loss: 0.5525, Raw IoU: 0.2902, Raw Dice: 0.4499, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:47:24,292 - INFO - Epoch 95/200: Train Loss: 0.4850, Val Loss: 0.5545, Raw IoU: 0.2887, Raw Dice: 0.4480, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:47:42,197 - INFO - Epoch 96/200: Train Loss: 0.4842, Val Loss: 0.5536, Raw IoU: 0.2900, Raw Dice: 0.4496, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:47:59,812 - INFO - Epoch 97/200: Train Loss: 0.4826, Val Loss: 0.5527, Raw IoU: 0.2906, Raw Dice: 0.4504, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:48:17,659 - INFO - Epoch 98/200: Train Loss: 0.4880, Val Loss: 0.5544, Raw IoU: 0.2888, Raw Dice: 0.4482, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:48:35,309 - INFO - Epoch 99/200: Train Loss: 0.4846, Val Loss: 0.5559, Raw IoU: 0.2881, Raw Dice: 0.4473, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:48:53,188 - INFO - Epoch 100/200: Train Loss: 0.4883, Val Loss: 0.5556, Raw IoU: 0.2888, Raw Dice: 0.4482, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:48:53,192 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 12:48:55,358 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 12:49:00,333 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_100.png
+2025-10-28 12:49:00,334 - INFO - 训练进度: 100/200, 当前最佳验证IoU: 0.2945
+2025-10-28 12:49:17,577 - INFO - Epoch 101/200: Train Loss: 0.4854, Val Loss: 0.5529, Raw IoU: 0.2899, Raw Dice: 0.4494, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:49:35,083 - INFO - Epoch 102/200: Train Loss: 0.4874, Val Loss: 0.5525, Raw IoU: 0.2903, Raw Dice: 0.4500, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:49:52,671 - INFO - Epoch 103/200: Train Loss: 0.4878, Val Loss: 0.5529, Raw IoU: 0.2902, Raw Dice: 0.4499, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:50:10,234 - INFO - Epoch 104/200: Train Loss: 0.4868, Val Loss: 0.5566, Raw IoU: 0.2874, Raw Dice: 0.4465, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:50:27,995 - INFO - Epoch 105/200: Train Loss: 0.4839, Val Loss: 0.5563, Raw IoU: 0.2875, Raw Dice: 0.4466, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:50:45,510 - INFO - Epoch 106/200: Train Loss: 0.4854, Val Loss: 0.5559, Raw IoU: 0.2874, Raw Dice: 0.4465, LR: 1.75e-05, Best IoU: 0.2945
+2025-10-28 12:50:45,510 - INFO - 早停机制触发: 50个epoch未改善
+2025-10-28 12:50:45,510 - INFO - 最终最佳验证IoU: 0.2945
+2025-10-28 12:50:45,510 - INFO - 训练总时间: 0h 25m 2s
+2025-10-28 12:50:45,515 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 12:50:47,708 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 12:50:47,708 - INFO - 训练完成! 最佳原始验证IoU: 0.2945
+2025-10-28 14:07:19,881 - INFO - === 开始训练 ===
+2025-10-28 14:07:19,881 - INFO - 设备: cuda
+2025-10-28 14:07:19,881 - INFO - 数据根目录: /root/UCBAM/U-Net_v2-master/unet_v2/归档
+2025-10-28 14:07:19,881 - INFO - 日志文件: ./checkpoints6-cbam-small/training.log
+2025-10-28 14:07:19,881 - INFO - 保存目录: ./checkpoints6-cbam-small
+2025-10-28 14:07:19,882 - INFO - 使用后处理: False
+2025-10-28 14:07:20,212 - INFO - ✅ 找到检查点: /root/UCBAM/U-Net_v2-master/unet_v2/checkpoints6-cbam-small/best_model.pth
+2025-10-28 14:07:20,213 - INFO - 检查点中的epoch: 55
+2025-10-28 14:07:20,213 - INFO - 检查点中的最佳IoU: 0.2945
+2025-10-28 14:07:20,213 - INFO - 检查点中的最佳后处理IoU: 0.2945
+2025-10-28 14:07:20,213 - INFO - 检查数据集结构:
+2025-10-28 14:07:20,213 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档 - 目录 - 存在: True
+2025-10-28 14:07:20,213 - INFO -     包含 4 个文件/文件夹
+2025-10-28 14:07:20,213 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/JPEGImages - 目录 - 存在: True
+2025-10-28 14:07:20,213 - INFO -     包含 573 个文件/文件夹
+2025-10-28 14:07:20,213 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/SegmentationClass - 目录 - 存在: True
+2025-10-28 14:07:20,214 - INFO -     包含 573 个文件/文件夹
+2025-10-28 14:07:20,214 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main - 目录 - 存在: True
+2025-10-28 14:07:20,214 - INFO -     包含 4 个文件/文件夹
+2025-10-28 14:07:20,214 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/train.txt - 文件 - 存在: True
+2025-10-28 14:07:20,214 - INFO -   /root/UCBAM/U-Net_v2-master/unet_v2/归档/ImageSets/Main/val.txt - 文件 - 存在: True
+2025-10-28 14:07:20,214 - INFO - 准备数据加载器...
+2025-10-28 14:07:20,215 - INFO - 训练集样本数: 429
+2025-10-28 14:07:20,215 - INFO - 验证集样本数: 142
+2025-10-28 14:07:20,433 - INFO - 初始化轻量级模型...
+2025-10-28 14:07:20,472 - INFO - ✅ 成功加载检查点，从 epoch 56 继续训练
+2025-10-28 14:07:20,472 - INFO - 之前最佳 IoU: 0.2945
+2025-10-28 14:07:20,472 - INFO - 之前最佳后处理 IoU: 0.2945
+2025-10-28 14:07:20,473 - INFO - 模型参数量: 总参数 1,978,420, 可训练参数 1,978,420
+2025-10-28 14:07:20,473 - INFO - 使用Tversky损失函数 (alpha=0.4, beta=0.6)
+2025-10-28 14:07:20,473 - INFO - 当前裂缝比例: 1.19%
+2025-10-28 14:07:20,475 - INFO - ✅ 优化器状态已恢复
+2025-10-28 14:07:20,475 - INFO - ✅ 训练历史已恢复: 55 个epoch记录
+2025-10-28 14:07:20,475 - INFO - 开始训练... 从epoch 56开始
+2025-10-28 14:07:39,397 - INFO - Epoch 57/200: Train Loss: 0.4430, Val Loss: 0.5372, Raw IoU: 0.2922, Raw Dice: 0.4523, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:07:57,319 - INFO - Epoch 58/200: Train Loss: 0.4419, Val Loss: 0.5370, Raw IoU: 0.2922, Raw Dice: 0.4523, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:08:15,244 - INFO - Epoch 59/200: Train Loss: 0.4607, Val Loss: 0.5389, Raw IoU: 0.2882, Raw Dice: 0.4475, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:08:33,161 - INFO - Epoch 60/200: Train Loss: 0.4548, Val Loss: 0.5381, Raw IoU: 0.2885, Raw Dice: 0.4478, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:08:33,169 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 14:08:35,596 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 14:08:40,189 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_60.png
+2025-10-28 14:08:58,763 - INFO - Epoch 61/200: Train Loss: 0.4773, Val Loss: 0.5356, Raw IoU: 0.2880, Raw Dice: 0.4472, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:09:17,633 - INFO - Epoch 62/200: Train Loss: 0.4729, Val Loss: 0.5309, Raw IoU: 0.2910, Raw Dice: 0.4509, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:09:35,739 - INFO - Epoch 63/200: Train Loss: 0.4712, Val Loss: 0.5312, Raw IoU: 0.2922, Raw Dice: 0.4523, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:09:54,823 - INFO - Epoch 64/200: Train Loss: 0.4734, Val Loss: 0.5335, Raw IoU: 0.2899, Raw Dice: 0.4495, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:10:12,922 - INFO - Epoch 65/200: Train Loss: 0.4733, Val Loss: 0.5328, Raw IoU: 0.2882, Raw Dice: 0.4475, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:10:31,964 - INFO - Epoch 66/200: Train Loss: 0.4718, Val Loss: 0.5336, Raw IoU: 0.2902, Raw Dice: 0.4498, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:10:50,988 - INFO - Epoch 67/200: Train Loss: 0.4729, Val Loss: 0.5313, Raw IoU: 0.2908, Raw Dice: 0.4506, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:11:09,839 - INFO - Epoch 68/200: Train Loss: 0.4757, Val Loss: 0.5322, Raw IoU: 0.2890, Raw Dice: 0.4485, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:11:28,024 - INFO - Epoch 69/200: Train Loss: 0.4692, Val Loss: 0.5311, Raw IoU: 0.2913, Raw Dice: 0.4512, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:11:46,485 - INFO - Epoch 70/200: Train Loss: 0.4734, Val Loss: 0.5327, Raw IoU: 0.2911, Raw Dice: 0.4509, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:12:05,214 - INFO - Epoch 71/200: Train Loss: 0.4731, Val Loss: 0.5329, Raw IoU: 0.2896, Raw Dice: 0.4491, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:12:23,428 - INFO - Epoch 72/200: Train Loss: 0.4673, Val Loss: 0.5315, Raw IoU: 0.2923, Raw Dice: 0.4524, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:12:42,644 - INFO - Epoch 73/200: Train Loss: 0.4653, Val Loss: 0.5340, Raw IoU: 0.2898, Raw Dice: 0.4494, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:13:00,626 - INFO - Epoch 74/200: Train Loss: 0.4620, Val Loss: 0.5348, Raw IoU: 0.2910, Raw Dice: 0.4508, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:13:18,955 - INFO - Epoch 75/200: Train Loss: 0.4585, Val Loss: 0.5376, Raw IoU: 0.2881, Raw Dice: 0.4474, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:13:38,330 - INFO - Epoch 76/200: Train Loss: 0.4584, Val Loss: 0.5342, Raw IoU: 0.2905, Raw Dice: 0.4502, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:13:56,659 - INFO - Epoch 77/200: Train Loss: 0.4536, Val Loss: 0.5332, Raw IoU: 0.2913, Raw Dice: 0.4512, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:14:15,193 - INFO - Epoch 78/200: Train Loss: 0.4682, Val Loss: 0.5331, Raw IoU: 0.2902, Raw Dice: 0.4499, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:14:33,305 - INFO - Epoch 79/200: Train Loss: 0.4600, Val Loss: 0.5329, Raw IoU: 0.2913, Raw Dice: 0.4512, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:14:51,311 - INFO - Epoch 80/200: Train Loss: 0.4631, Val Loss: 0.5331, Raw IoU: 0.2907, Raw Dice: 0.4504, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:14:51,318 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 14:14:53,653 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 14:14:58,767 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_80.png
+2025-10-28 14:15:16,588 - INFO - Epoch 81/200: Train Loss: 0.4715, Val Loss: 0.5314, Raw IoU: 0.2899, Raw Dice: 0.4495, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:15:34,541 - INFO - Epoch 82/200: Train Loss: 0.4689, Val Loss: 0.5306, Raw IoU: 0.2921, Raw Dice: 0.4521, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:15:52,134 - INFO - Epoch 83/200: Train Loss: 0.4744, Val Loss: 0.5328, Raw IoU: 0.2874, Raw Dice: 0.4465, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:16:09,643 - INFO - Epoch 84/200: Train Loss: 0.4666, Val Loss: 0.5300, Raw IoU: 0.2919, Raw Dice: 0.4519, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:16:27,487 - INFO - Epoch 85/200: Train Loss: 0.4721, Val Loss: 0.5339, Raw IoU: 0.2886, Raw Dice: 0.4479, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:16:44,974 - INFO - Epoch 86/200: Train Loss: 0.4723, Val Loss: 0.5304, Raw IoU: 0.2939, Raw Dice: 0.4543, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:17:03,517 - INFO - Epoch 87/200: Train Loss: 0.4610, Val Loss: 0.5313, Raw IoU: 0.2919, Raw Dice: 0.4519, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:17:21,185 - INFO - Epoch 88/200: Train Loss: 0.4734, Val Loss: 0.5300, Raw IoU: 0.2908, Raw Dice: 0.4506, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:17:39,184 - INFO - Epoch 89/200: Train Loss: 0.4664, Val Loss: 0.5319, Raw IoU: 0.2903, Raw Dice: 0.4500, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:17:56,827 - INFO - Epoch 90/200: Train Loss: 0.4620, Val Loss: 0.5295, Raw IoU: 0.2926, Raw Dice: 0.4527, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:18:14,310 - INFO - Epoch 91/200: Train Loss: 0.4673, Val Loss: 0.5319, Raw IoU: 0.2906, Raw Dice: 0.4503, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:18:32,107 - INFO - Epoch 92/200: Train Loss: 0.4659, Val Loss: 0.5316, Raw IoU: 0.2896, Raw Dice: 0.4492, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:18:49,369 - INFO - Epoch 93/200: Train Loss: 0.4655, Val Loss: 0.5310, Raw IoU: 0.2919, Raw Dice: 0.4519, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:19:06,955 - INFO - Epoch 94/200: Train Loss: 0.4644, Val Loss: 0.5338, Raw IoU: 0.2907, Raw Dice: 0.4504, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:19:24,671 - INFO - Epoch 95/200: Train Loss: 0.4673, Val Loss: 0.5317, Raw IoU: 0.2890, Raw Dice: 0.4484, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:19:42,004 - INFO - Epoch 96/200: Train Loss: 0.4668, Val Loss: 0.5299, Raw IoU: 0.2934, Raw Dice: 0.4537, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:19:59,793 - INFO - Epoch 97/200: Train Loss: 0.4617, Val Loss: 0.5293, Raw IoU: 0.2931, Raw Dice: 0.4534, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:20:17,250 - INFO - Epoch 98/200: Train Loss: 0.4666, Val Loss: 0.5305, Raw IoU: 0.2908, Raw Dice: 0.4506, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:20:34,762 - INFO - Epoch 99/200: Train Loss: 0.4663, Val Loss: 0.5310, Raw IoU: 0.2891, Raw Dice: 0.4485, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:20:52,578 - INFO - Epoch 100/200: Train Loss: 0.4649, Val Loss: 0.5314, Raw IoU: 0.2908, Raw Dice: 0.4505, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:20:52,582 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 14:20:54,806 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 14:20:59,494 - INFO - 验证结果可视化已保存: ./checkpoints6-cbam-small/validation_results_epoch_100.png
+2025-10-28 14:20:59,494 - INFO - 训练进度: 100/200, 当前最佳验证IoU: 0.2945
+2025-10-28 14:21:17,046 - INFO - Epoch 101/200: Train Loss: 0.4617, Val Loss: 0.5301, Raw IoU: 0.2908, Raw Dice: 0.4505, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:21:34,700 - INFO - Epoch 102/200: Train Loss: 0.4632, Val Loss: 0.5297, Raw IoU: 0.2912, Raw Dice: 0.4510, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:21:52,221 - INFO - Epoch 103/200: Train Loss: 0.4650, Val Loss: 0.5288, Raw IoU: 0.2923, Raw Dice: 0.4524, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:22:09,854 - INFO - Epoch 104/200: Train Loss: 0.4579, Val Loss: 0.5298, Raw IoU: 0.2926, Raw Dice: 0.4528, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:22:27,428 - INFO - Epoch 105/200: Train Loss: 0.4656, Val Loss: 0.5309, Raw IoU: 0.2911, Raw Dice: 0.4510, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:22:44,940 - INFO - Epoch 106/200: Train Loss: 0.4686, Val Loss: 0.5321, Raw IoU: 0.2883, Raw Dice: 0.4476, LR: 2.50e-05, Best IoU: 0.2945
+2025-10-28 14:22:44,940 - INFO - 早停机制触发: 50个epoch未改善
+2025-10-28 14:22:44,941 - INFO - 最终最佳验证IoU: 0.2945
+2025-10-28 14:22:44,941 - INFO - 训练总时间: 0h 15m 24s
+2025-10-28 14:22:44,945 - INFO - 训练指标已保存到: ./checkpoints6-cbam-small/training_metrics.csv
+2025-10-28 14:22:47,168 - INFO - 训练图表已更新: ./checkpoints6-cbam-small/training_metrics.png
+2025-10-28 14:22:47,168 - INFO - 训练完成! 最佳原始验证IoU: 0.2945
